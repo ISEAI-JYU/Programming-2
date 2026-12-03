@@ -1,4 +1,4 @@
-Extend the [`CollectibleCard` class](https://humppabyte.github.io/Programming-2/part6/01-functional-interfaces-and-lambda-expressions.html#the-comparator-interface)
+Extend the [`CollectibleCard` class](https://programming2.it.jyu.fi/part6/01-functional-interfaces-and-lambda-expressions.html#the-comparator-interface)
 by adding an attribute `String rarity`. The rarity of a collectible card can be one of the following values (from least rare to most rare):
 `C`, `U`, `R`, `RR`, `RRR`, `SR`, `AR`, `SAR`, `UR`.
 
