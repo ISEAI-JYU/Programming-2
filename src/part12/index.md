@@ -37,3 +37,17 @@ Finally, write a short individual reflection on your work. The reflection is req
 </handout>
 <task-link><a href="https://tim.jyu.fi/view/kurssit/it/iseai/26-27/programming2/exercises/part12/exercise2">Complete this exercise in TIM</a></task-link>
 </task>
+
+## Final submission
+
+Submit the final project here.
+
+<task>
+<task-title>Exercise 12.3: Final submission</task-title>
+<handout>
+
+{{#include ../exercises/12-3-final-submission/handout.md}}
+
+</handout>
+<task-link><a href="https://tim.jyu.fi/view/kurssit/it/iseai/26-27/programming2/exercises/part12/exercise3">Complete this exercise in TIM</a></task-link>
+</task>
