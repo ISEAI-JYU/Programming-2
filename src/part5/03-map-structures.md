@@ -329,7 +329,7 @@ for (String key : linked.keySet()) {
 
 `LinkedHashMap` is well suited for situations such as storing recently viewed products in an online store.
 A product can be retrieved quickly using its product identifier as a key, while the products remain in the same order in which the user viewed them.
-This makes the structure useful when both fast lookup and a user-friendly ordering are required.
+This makes the structure useful when both fast lookup and iteration in insertion order are required.
 
 ***
 
