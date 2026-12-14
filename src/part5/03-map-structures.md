@@ -337,7 +337,7 @@ This makes the structure useful when both fast lookup and a user-friendly orderi
 
 `TreeMap` differs from the previous implementations in that it uses a tree structure rather than a hash table as its underlying data structure.
 It implements the interfaces `SortedMap` and `NavigableMap`.
-`SortedMap` guarantees that keys are always maintained in **natural sorted order**, and `NavigableMap` extends this functionality by providing operations for finding keys immediately above or below a given key.
+SortedMap guarantees that keys are always kept in sorted order: by default in their natural order, or in the order defined by a Comparator given to the map. NavigableMap extends this functionality by providing operations for finding keys immediately above or below a given key.
 Unlike the other map implementations discussed in this chapter, `TreeMap` does not allow `null` as a key because `null` values cannot be compared with other keys to determine their order.
 
 Because of its tree structure, `TreeMap` is slower than `HashMap`, but it provides automatic ordering of keys.
